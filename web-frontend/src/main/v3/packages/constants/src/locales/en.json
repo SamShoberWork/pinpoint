@@ -126,7 +126,10 @@
       "REGISTRATION": {
         "TITLE": "User registration",
         "DESCRIPTION": "Create your Pinpoint user profile for alarms and user groups.",
-        "SUCCESS": "Registration completed successfully."
+        "SUCCESS": "Registration completed successfully.",
+        "BACK_TO_SERVER_MAP": "Back to Server map",
+        "HELP_INTRO": "If you need a Pinpoint user profile for alarms and user groups,",
+        "HELP_SECTION_TITLE": "User account"
       },
       "LABEL": {
         "USER_ADD_BUTTON": "Add user",

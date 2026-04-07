@@ -152,6 +152,7 @@ export const UserForm = ({
                 <FormControl>
                   <Input
                     {...field}
+                    autoComplete="username"
                     className={cn('focus-visible:ring-0', {
                       'border-status-fail': fieldState.invalid,
                     })}
@@ -171,6 +172,7 @@ export const UserForm = ({
                 <FormControl>
                   <Input
                     {...field}
+                    autoComplete="name"
                     className={cn('focus-visible:ring-0', {
                       'border-status-fail': fieldState.invalid,
                     })}
@@ -194,6 +196,7 @@ export const UserForm = ({
                 <FormControl>
                   <Input
                     {...field}
+                    autoComplete="organization"
                     className={cn('focus-visible:ring-0', {
                       'border-status-fail': fieldState.invalid,
                     })}
@@ -234,6 +237,7 @@ export const UserForm = ({
                     }}
                     inputProps={{
                       readOnly: !enableUserEdit,
+                      autoComplete: 'tel',
                     }}
                   />
                 </FormControl>
@@ -252,6 +256,8 @@ export const UserForm = ({
                 <FormControl>
                   <Input
                     {...field}
+                    type="email"
+                    autoComplete="email"
                     className={cn('focus-visible:ring-0', {
                       'border-status-fail': fieldState.invalid,
                     })}
